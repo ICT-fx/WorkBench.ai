@@ -43,6 +43,11 @@ export function Footer({ locale, dict }: { locale: Locale; dict: Dictionary }) {
                 </Link>
               </li>
             ))}
+            <li>
+              <a href={EDITEUR.analyseur} className="text-encre-pale no-underline hover:text-encre hover:underline">
+                {footer.siteAnalyser}
+              </a>
+            </li>
           </ul>
         </nav>
       </div>
