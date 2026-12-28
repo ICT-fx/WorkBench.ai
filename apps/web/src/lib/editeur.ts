@@ -10,4 +10,6 @@ export const EDITEUR = {
   nom: "Flowera",
   hote: "flowera.ch",
   url: "https://flowera.ch",
+  /** L'analyseur gratuit de sites web de Flowera, en français seulement. */
+  analyseur: "https://www.flowera.ch/outils/analyse-seo-geo",
 } as const;

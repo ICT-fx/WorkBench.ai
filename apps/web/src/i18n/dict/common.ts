@@ -22,6 +22,7 @@ const fr = {
   footer: {
     publishedBy: "Publié par Flowera.",
     visitPublisher: "Aller sur flowera.ch",
+    siteAnalyser: "Analyser l'attractivité d'un site web",
     verifiable:
       "Les documents de test, les réponses brutes des modèles et le code de notation sont dans le dépôt public : chaque chiffre mesuré de ce site peut être recalculé.",
     methodology: "Méthodologie",
@@ -124,6 +125,7 @@ const en: typeof fr = {
   footer: {
     publishedBy: "Published by Flowera.",
     visitPublisher: "Go to flowera.ch",
+    siteAnalyser: "Test a website's appeal (in French)",
     verifiable:
       "Test documents, raw model answers and scoring code live in the public repository: every measured figure on this site can be recomputed.",
     methodology: "Methodology",
